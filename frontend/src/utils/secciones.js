@@ -1,0 +1,105 @@
+import { ROLES } from "./roles"
+
+export const SECCIONES = [
+    {
+        path: "usuarios",
+        titulo: "Usuarios",
+        icono: "👥",
+        descripcion: "Alta, edición y baja de usuarios y roles",
+        roles: [ROLES.ADMIN],
+    },
+    {
+        path: "servicios",
+        titulo: "Servicios",
+        icono: "🧩",
+        descripcion: "Catálogo de servicios y precios",
+        roles: [ROLES.ADMIN],
+    },
+    {
+        path: "proyectos",
+        titulo: "Proyectos",
+        icono: "🗂️",
+        descripcion: "Todos los proyectos y su asignación",
+        roles: [ROLES.ADMIN],
+    },
+    {
+        path: "estadisticas",
+        titulo: "Estadísticas",
+        icono: "📊",
+        descripcion: "Resumen general del negocio",
+        roles: [ROLES.ADMIN],
+    },
+    {
+        path: "solicitudes",
+        titulo: "Solicitudes",
+        icono: "📨",
+        descripcion: "Presupuestos pedidos por clientes",
+        roles: [ROLES.ADMIN, ROLES.COMERCIAL],
+    },
+    {
+        path: "prospectos",
+        titulo: "Prospectos",
+        icono: "🤝",
+        descripcion: "Locales contactados y su estado",
+        roles: [ROLES.COMERCIAL],
+    },
+    {
+        path: "consultas",
+        titulo: "Consultas web",
+        icono: "💬",
+        descripcion: "Mensajes del formulario de contacto",
+        roles: [ROLES.COMERCIAL],
+    },
+    {
+        path: "tablero",
+        titulo: "Mis proyectos",
+        icono: "🧑‍💻",
+        descripcion: "Tablero de proyectos asignados",
+        roles: [ROLES.DESARROLLADOR],
+    },
+    {
+        path: "sueldos",
+        titulo: "Sueldos",
+        icono: "💵",
+        descripcion: "Liquidación de sueldos del equipo",
+        roles: [ROLES.CONTABLE, ROLES.ADMIN],
+    },
+    {
+        path: "facturacion",
+        titulo: "Facturación",
+        icono: "🧾",
+        descripcion: "Facturas de cada proyecto",
+        roles: [ROLES.CONTABLE, ROLES.ADMIN],
+    },
+    {
+        path: "vencimientos",
+        titulo: "Vencimientos ARCA",
+        icono: "📆",
+        descripcion: "Calendario de impuestos y trámites",
+        roles: [ROLES.CONTABLE],
+    },
+    { path: "cotizador", titulo: "Cotizador", icono: "🧮", descripcion: "Armá tu presupuesto", roles: [ROLES.CLIENTE] },
+    {
+        path: "mi-proyecto",
+        titulo: "Mi proyecto",
+        icono: "🚀",
+        descripcion: "Seguí el avance de tu app",
+        roles: [ROLES.CLIENTE],
+    },
+    {
+        path: "tickets",
+        titulo: "Tickets de soporte",
+        icono: "🎫",
+        descripcion: "Pedidos de cambios de los clientes",
+        roles: [ROLES.ADMIN, ROLES.DESARROLLADOR],
+    },
+    {
+        path: "soporte",
+        titulo: "Soporte",
+        icono: "🛟",
+        descripcion: "Pedí cambios o reportá problemas",
+        roles: [ROLES.CLIENTE],
+    },
+]
+
+export const seccionesPorRol = (rol) => SECCIONES.filter((s) => s.roles.includes(rol))
